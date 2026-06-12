@@ -6,7 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node --watch index.js",
-    "db:run": "node --watch prisma.js"
+    "db:run": "nodemon prisma.js"
   },
   "keywords": [],
   "author": "",
@@ -25,6 +25,7 @@
     "express": "^5.2.1"
   },
   "devDependencies": {
+    "nodemon": "^3.1.14",
     "prisma": "^7.8.0"
   }
 }
